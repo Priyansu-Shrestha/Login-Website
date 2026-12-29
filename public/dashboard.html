@@ -1,40 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your account | PriyansuCodes</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="dashboard.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard | PriyansuCodes</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body data-page="dashboard">
-  <div class="app">
-    <div class="side">
-      <p class="brand"><span>P</span>PriyansuCodes</p>
-      <a class="link" href="password.html">🔑 Change password</a>
-      <button class="link" id="logout">↪ Log out</button>
-    </div>
-    <main>
-      <section class="hero">
-        <div id="avatar" aria-hidden="true"></div>
-        <div>
-          <h1 id="hello">Welcome</h1>
-          <p id="today"></p>
-        </div>
-        <img src="art.svg" alt="">
-      </section>
-      <section class="cards">
-        <article><i>📅</i><p>Days as a member</p><strong id="days">–</strong></article>
-        <article><i>🔒</i><p>Password last changed</p><strong id="changed">–</strong></article>
-        <article><i>✅</i><p>Account status</p><strong>Active</strong></article>
-      </section>
-      <section class="panel">
-        <h2>Profile</h2>
-        <dl id="profile"></dl>
-      </section>
-      <p id="msg" role="alert"></p>
-    </main>
-  </div>
-  <script src="script.js"></script>
+<main class="dash">
+<header class="hero"><div id="avatar"></div><div><p class="brand">PriyansuCodes</p><h1 id="hello">Welcome</h1><p id="today"></p></div><img src="art.svg" alt=""></header>
+<section class="cards"><article><i>📅</i><p>Days as member</p><strong id="days">–</strong></article><article><i>🔑</i><p>Password changed</p><strong id="changed">–</strong></article><article><i>🛡️</i><p>Account</p><strong>Protected</strong></article></section>
+<div class="two">
+<section class="panel"><h2>Identity profile</h2><dl id="profile"></dl></section>
+<section class="panel"><h2>Protection status</h2><ul class="checks"><li>bcrypt password hashing</li><li>Password reuse protection</li><li>Login rate limiting</li><li>Protected session cookie</li><li>Server-side CAPTCHA</li></ul></section>
+</div>
+<div class="actions"><a class="button" href="password.html">Change password</a><button class="ghost" id="logout">Log out</button></div>
+<p id="msg" role="alert"></p>
+</main>
+<script src="script.js"></script>
 </body>
 </html>

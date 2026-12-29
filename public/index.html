@@ -1,51 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Create account | PriyansuCodes</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Create your account | PriyansuCodes</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body data-page="register">
-  <div class="shell">
-    <aside>
-      <p class="brand"><span>P</span>PriyansuCodes</p>
-      <img src="art.svg" alt="">
-      <h2>Join in three steps</h2>
-      <p>Your details, a password, then a quick picture check.</p>
-    </aside>
-    <main>
-      <h1>Create account</h1>
-<ol id="steps"><li>Your details</li><li>Password</li><li>Verify</li></ol>
+<div class="shell">
+<aside><p class="brand"><b>◆</b> PriyansuCodes</p><img src="art.svg" alt=""><h2>Your digital life.<br><span>Protected by design.</span></h2><p>Create a secure account in three quick steps.</p><ul><li>Password strength checks</li><li>CAPTCHA protection</li><li>Hashed password storage</li></ul></aside>
+<main><h1>Create your account</h1>
+<ol id="steps"><li>Details</li><li>Password</li><li>Verify</li></ol>
 <form novalidate>
 <div class="step">
-<label for="username">Username</label>
-<input id="username" name="username" type="text" autocomplete="username">
-<label for="email">Email</label>
-<input id="email" name="email" type="email" autocomplete="email">
+<label for="username">Username</label><input id="username" type="text" autocomplete="username" placeholder="Choose a username">
+<label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com">
 </div>
 <div class="step" hidden>
-<label for="password">Password</label>
-<input id="password" name="password" type="password" autocomplete="new-password">
-<div id="bar"><i></i></div>
-<p id="level" aria-live="polite"></p>
-<ul id="tips"></ul>
-<label for="confirm">Confirm password</label>
-<input id="confirm" name="confirm" type="password" autocomplete="new-password">
+<label for="password">Password</label><input id="password" type="password" autocomplete="new-password" placeholder="Create a strong password">
+<div id="bar"><i></i></div><p id="level" aria-live="polite"></p><ul id="tips"></ul>
+<label for="confirm">Confirm password</label><input id="confirm" type="password" autocomplete="new-password" placeholder="Enter it again">
 </div>
 <div class="step" hidden>
-<p id="prompt">Loading image check…</p>
-<div id="grid"></div>
-<p id="capmsg" role="status"></p>
-<button type="button" class="ghost" id="refresh">New images</button>
+<p id="prompt">Loading image check…</p><div id="grid"></div><p id="capmsg" role="status"></p><button type="button" class="ghost" id="refresh">↻ New images</button>
 </div>
 <div class="actions"><button type="button" class="ghost" id="back" hidden>Back</button><button class="submit">Continue</button></div>
 </form>
-      <p id="msg" role="alert"></p>
-<p class="alt">Already have an account? <a href="login.html">Log in</a></p>
-    </main>
-  </div>
-  <script src="strength.js"></script>
-  <script src="script.js"></script>
+<p id="msg" role="alert"></p>
+<p class="alt">Already registered? <a href="login.html">Sign in instead</a></p>
+</main>
+</div>
+<script src="strength.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

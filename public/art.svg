@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240">
-<circle cx="160" cy="120" r="108" fill="#fff" opacity=".1"/><circle cx="272" cy="42" r="18" fill="#ffc857"/><circle cx="42" cy="190" r="11" fill="#5eead4"/>
-<rect x="62" y="56" width="196" height="132" rx="14" fill="#fff"/><path d="M62 70a14 14 0 0 1 14-14h168a14 14 0 0 1 14 14v12H62z" fill="#c7d2fe"/>
-<circle cx="78" cy="69" r="4" fill="#fb7185"/><circle cx="92" cy="69" r="4" fill="#ffc857"/><circle cx="106" cy="69" r="4" fill="#34d399"/>
-<circle cx="112" cy="120" r="22" fill="#6366f1"/><path d="M78 172c4-38 64-38 68 0z" fill="#6366f1"/>
-<g fill="#e0e7ff"><rect x="164" y="106" width="72" height="11" rx="5"/><rect x="164" y="128" width="52" height="11" rx="5"/></g><rect x="164" y="152" width="72" height="20" rx="10" fill="#14b8a6"/>
-<path d="M44 208h232" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" fill="none">
+<style>.f{animation:f 4s ease-in-out infinite}.r{transform-origin:160px 120px;animation:r 18s linear infinite}@keyframes f{50%{transform:translateY(-9px)}}@keyframes r{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<circle cx="160" cy="120" r="80" fill="#8b5cf6" opacity=".22"/>
+<g class="r" stroke="#c4c4ff" opacity=".6"><circle cx="160" cy="120" r="105" stroke-dasharray="3 9"/><circle cx="265" cy="120" r="7" fill="#5eead4"/><circle cx="55" cy="120" r="5" fill="#facc15"/></g>
+<g class="f"><path d="M160 48l58 22v45c0 38-25 63-58 77-33-14-58-39-58-77V70z" fill="#6366f1" stroke="#fff" stroke-width="3"/>
+<rect x="135" y="110" width="50" height="40" rx="8" fill="#fff"/><path d="M145 110V98a15 15 0 0 1 30 0v12" stroke="#fff" stroke-width="7"/><circle cx="160" cy="129" r="6" fill="#6366f1"/></g></svg>

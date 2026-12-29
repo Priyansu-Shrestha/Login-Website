@@ -29,7 +29,7 @@ function stepError() {
 function addShowButtons() {
   for (const input of document.querySelectorAll('input[type="password"]')) {
     const wrap = document.createElement('div');
-    wrap.className = 'field';
+    wrap.className = 'pw-wrap';
     input.replaceWith(wrap);
     const eye = document.createElement('button');
     eye.type = 'button';
@@ -149,6 +149,23 @@ function fillSummary(user) {
   set('today', new Date().toLocaleDateString('en-GB', { dateStyle: 'full' }));
   set('days', Math.max(0, Math.floor((Date.now() - toDate(user.created_at)) / 86400000)));
   set('changed', user.changed_at ? toDate(user.changed_at).toLocaleDateString('en-GB') : 'Never');
+}
+
+function animateDashboard() {
+  const today = document.getElementById('today');
+  const tick = () => { today.textContent = new Date().toLocaleString('en-GB', { dateStyle: 'full', timeStyle: 'medium' }); };
+  tick();
+  setInterval(tick, 1000);
+
+  const days = document.getElementById('days');
+  const total = Number(days.textContent);
+  const start = performance.now();
+  const count = (now) => {
+    const t = Math.min(Math.max((now - start) / 1200, 0), 1);
+    days.textContent = Math.round(total * t);
+    if (t < 1) requestAnimationFrame(count);
+  };
+  requestAnimationFrame(count);
 }
 
 async function onSubmit(event) {
